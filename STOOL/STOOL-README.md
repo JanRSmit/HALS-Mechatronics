@@ -12,3 +12,4 @@ This triangle is flexible, thus very microphone friendly, as i experienced also 
 In the F360 file is also a placement caliper. On the placement caliper i glued a paper measure i found in Home improvement store/(DIY Store), so the DUT alignment is easy and above all reproducable.
 
 2026-12-27 DUT STool 3.0 (DUT-STOOL V3.0.f3d) Added some sizes of stools and new design of the Stool fitting on the main beam, where on the upper end a small conical surface is designed, that clamps the upper end of the central pillar. It provides a much better tight fit. 
+![Alt text](Screenshot-2026-09-30-121334.png)
